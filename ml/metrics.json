@@ -1,0 +1,28 @@
+{
+  "task": "regression",
+  "target": "Simulated CGPA",
+  "model": "Polynomial Ridge Regression (degree 2)",
+  "n_samples": 500,
+  "n_train": 400,
+  "n_test": 100,
+  "r2": 0.905,
+  "mae": 0.3,
+  "rmse": 0.36,
+  "features": [
+    {
+      "name": "mastery_percent",
+      "label": "Mastery Percent",
+      "type": "number",
+      "min": 20,
+      "max": 100
+    }
+  ],
+  "importances": [
+    {
+      "name": "mastery_percent",
+      "label": "Mastery Percent",
+      "importance": 1.0
+    }
+  ],
+  "dataset": "synthetic domain data generated from the specification"
+}
